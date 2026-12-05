@@ -1,0 +1,6 @@
+{
+  "name": "AL-SABA MOBILE SALES & SERVICE",
+  "description": "Flagship mobile sales, display replacement, hardware repair, certified 2nd-hand smartphones, accessories, remotes, and recharges beside Jamia Masjid Main Gate, Wadi (Jn.), Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
